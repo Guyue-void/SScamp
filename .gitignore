@@ -1,0 +1,89 @@
+# 依赖和构建输出
+target/
+!target/*.jar
+.mvn/wrapper/maven-wrapper.jar
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.tar.gz
+
+# IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+.springBeans
+.sts4-cache
+.apt_generated
+.attach_pid*
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+build/
+*.swp
+*.swo
+
+# 日志
+*.log
+logs/
+
+# 🔴🔴🔴 必须添加：敏感配置文件 🔴🔴🔴
+.env
+application-*.properties
+application-*.yml
+application.properties
+application.yml
+# 如果需要保留示例配置文件，重命名为application.properties.example
+# 但application.properties本身不能上传
+
+# 数据库
+*.db
+*.sqlite
+*.h2.db
+*.sql
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 系统临时文件
+*.tmp
+*.temp
+*~
+~*
+
+# 编译类文件
+*.class
+
+# 帮助文件（Spring Boot生成）
+HELP.md
+ 
+# �ϴ�Ŀ¼ 
+uploads/ 
+ 
+# ��־�ļ� 
+*.log 
+logs/ 
+ 
+# �ϴ�Ŀ¼ 
+uploads/ 
+ 
+# ��־�ļ� 
+*.log 
+logs/ 
+ 
+# �ϴ�Ŀ¼ 
+uploads/ 
+ 
+# ��־�ļ� 
+*.log 
+logs/ 

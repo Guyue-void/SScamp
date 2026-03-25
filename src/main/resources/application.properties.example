@@ -1,0 +1,11 @@
+# Êı¾İ¿âÅäÖÃ 
+spring.datasource.url=jdbc:mysql://localhost:3306/deltaforce?useSSL=false&serverTimezone=UTC 
+spring.datasource.username=your_username 
+spring.datasource.password=your_password 
+ 
+# JPAÅäÖÃ 
+spring.jpa.hibernate.ddl-auto=update 
+spring.jpa.show-sql=true 
+ 
+# ·şÎñÆ÷ÅäÖÃ 
+server.port=8080 
